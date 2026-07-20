@@ -1,4 +1,4 @@
-package com.bank.app.model.controller;
+package com.bank.app.controller;
 
 
 import com.bank.app.model.Customer;
